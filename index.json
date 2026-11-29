@@ -18,23 +18,23 @@
       "bytes": 1063840
     },
     "ottawa": {
-      "generatedAt": "2026-11-22T09:21:27.037Z",
-      "feedStart": "20261120",
+      "generatedAt": "2026-11-29T09:21:59.865Z",
+      "feedStart": "20261127",
       "feedEnd": "20261220",
       "lines": 6,
       "trips": 3829,
-      "bytes": 222517
+      "bytes": 222497
     },
     "toronto": {
-      "generatedAt": "2026-11-22T09:21:44.253Z",
-      "feedStart": "20261117",
+      "generatedAt": "2026-11-29T09:22:08.178Z",
+      "feedStart": "20261127",
       "feedEnd": "20261219",
       "lines": 33,
-      "trips": 17316,
-      "bytes": 1611706
+      "trips": 17489,
+      "bytes": 1627072
     },
     "vancouver": {
-      "generatedAt": "2026-11-22T09:27:04.189Z",
+      "generatedAt": "2026-11-29T09:22:11.856Z",
       "feedStart": "20260907",
       "feedEnd": "20270103",
       "lines": 5,

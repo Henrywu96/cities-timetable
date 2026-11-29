@@ -13,17 +13,17 @@
     "https://www.viarail.ca/sites/all/files/gtfs/viarail.zip": "\"fa778-660b4faab2c8b\" | Fri, 20 Nov 2026 13:11:16 GMT | 1025912"
   },
   "ottawa": {
-    "https://oct-gtfs-emasagcnfmcgeham.z01.azurefd.net/public-access/GTFSExport.zip": "0x8DF468E2E2FF004 | Thu, 19 Nov 2026 22:40:58 GMT | 52126397",
+    "https://oct-gtfs-emasagcnfmcgeham.z01.azurefd.net/public-access/GTFSExport.zip": "0x8DF4C1BA9A6DB7B | Fri, 27 Nov 2026 00:16:20 GMT | 42077282",
     "https://www.viarail.ca/sites/all/files/gtfs/viarail.zip": "\"fa778-660b4faab2c8b\" | Fri, 20 Nov 2026 13:11:16 GMT | 1025912"
   },
   "toronto": {
-    "https://assets.metrolinx.com/raw/upload/Documents/Metrolinx/Open%20Data/GO-GTFS.zip": "\"c71cae88126cfcac6fd62523f0156899\" | Tue, 17 Nov 2026 18:51:44 GMT | 18999701",
+    "https://assets.metrolinx.com/raw/upload/Documents/Metrolinx/Open%20Data/GO-GTFS.zip": "\"f170e31fa08ae6be700d1a6b738e6e91\" | Fri, 27 Nov 2026 20:53:58 GMT | 15839261",
     "https://assets.metrolinx.com/raw/upload/Documents/Metrolinx/Open%20Data/UP-GTFS.zip": "\"57efc203a679c9302b04c7b1662dc270\" | Tue, 17 Nov 2026 19:17:47 GMT | 921400",
     "https://opendata.toronto.ca/toronto.transit.commission/ttc-routes-and-schedules/OpenData_TTC_Schedules.zip": "\"1bb2880-65f86db2914c0\" | Thu, 05 Nov 2026 12:44:27 GMT | 29042816",
     "https://www.viarail.ca/sites/all/files/gtfs/viarail.zip": "\"fa778-660b4faab2c8b\" | Fri, 20 Nov 2026 13:11:16 GMT | 1025912"
   },
   "vancouver": {
-    "https://gtfs-static.translink.ca/gtfs/google_transit.zip": "Fri, 20 Nov 2026 19:40:27 GMT | 16194078",
+    "https://gtfs-static.translink.ca/gtfs/google_transit.zip": "Fri, 27 Nov 2026 13:37:18 GMT | 16199996",
     "https://www.viarail.ca/sites/all/files/gtfs/viarail.zip": "\"fa778-660b4faab2c8b\" | Fri, 20 Nov 2026 13:11:16 GMT | 1025912"
   },
   "waterloo": {
