@@ -1,6 +1,6 @@
 {
   "calgary": {
-    "https://data.calgary.ca/download/npk7-z3bj/application%2Fzip": "\"4188a776-38a1-4696-88ab-5d83681d82ee\" | 10039995"
+    "https://data.calgary.ca/download/npk7-z3bj/application%2Fzip": "\"34c31957-8a40-4047-8c26-f372ff7f6e10\" | 21592837"
   },
   "edmonton-extras": {
     "https://raw.githubusercontent.com/colinjstepney/Stepney-Transit-Consulting/main/ERRSHighLevel_feed/feed-ERRS.zip": "W/\"0a1f0882cdbcbbab5e823d4ff8ceb77e4a45e89ff9b8b4c6142274485e3389e4\" | 9073",
@@ -13,17 +13,17 @@
     "https://www.viarail.ca/sites/all/files/gtfs/viarail.zip": "\"fa778-660b4faab2c8b\" | Fri, 20 Nov 2026 13:11:16 GMT | 1025912"
   },
   "ottawa": {
-    "https://oct-gtfs-emasagcnfmcgeham.z01.azurefd.net/public-access/GTFSExport.zip": "0x8DF4C1BA9A6DB7B | Fri, 27 Nov 2026 00:16:20 GMT | 42077282",
+    "https://oct-gtfs-emasagcnfmcgeham.z01.azurefd.net/public-access/GTFSExport.zip": "0x8DF51A211C20ECA | Fri, 04 Dec 2026 01:01:03 GMT | 36030742",
     "https://www.viarail.ca/sites/all/files/gtfs/viarail.zip": "\"fa778-660b4faab2c8b\" | Fri, 20 Nov 2026 13:11:16 GMT | 1025912"
   },
   "toronto": {
-    "https://assets.metrolinx.com/raw/upload/Documents/Metrolinx/Open%20Data/GO-GTFS.zip": "\"f170e31fa08ae6be700d1a6b738e6e91\" | Fri, 27 Nov 2026 20:53:58 GMT | 15839261",
-    "https://assets.metrolinx.com/raw/upload/Documents/Metrolinx/Open%20Data/UP-GTFS.zip": "\"57efc203a679c9302b04c7b1662dc270\" | Tue, 17 Nov 2026 19:17:47 GMT | 921400",
+    "https://assets.metrolinx.com/raw/upload/Documents/Metrolinx/Open%20Data/GO-GTFS.zip": "\"d82c53f0dfb0c33be220c20ca3c7079f\" | Thu, 03 Dec 2026 20:24:36 GMT | 10949259",
+    "https://assets.metrolinx.com/raw/upload/Documents/Metrolinx/Open%20Data/UP-GTFS.zip": "\"a6b042bb6d62b636fd9d73da42304982\" | Thu, 03 Dec 2026 20:25:13 GMT | 922419",
     "https://opendata.toronto.ca/toronto.transit.commission/ttc-routes-and-schedules/OpenData_TTC_Schedules.zip": "\"1bb2880-65f86db2914c0\" | Thu, 05 Nov 2026 12:44:27 GMT | 29042816",
     "https://www.viarail.ca/sites/all/files/gtfs/viarail.zip": "\"fa778-660b4faab2c8b\" | Fri, 20 Nov 2026 13:11:16 GMT | 1025912"
   },
   "vancouver": {
-    "https://gtfs-static.translink.ca/gtfs/google_transit.zip": "Fri, 27 Nov 2026 13:37:18 GMT | 16199996",
+    "https://gtfs-static.translink.ca/gtfs/google_transit.zip": "Fri, 04 Dec 2026 13:37:21 GMT | 16202539",
     "https://www.viarail.ca/sites/all/files/gtfs/viarail.zip": "\"fa778-660b4faab2c8b\" | Fri, 20 Nov 2026 13:11:16 GMT | 1025912"
   },
   "waterloo": {
