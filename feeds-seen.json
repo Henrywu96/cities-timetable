@@ -8,25 +8,30 @@
     "specials/edmonton-christmas-streetcar": "local 77dbeeb3496d2eff"
   },
   "montreal": {
-    "https://files.mobilitydatabase.org/mdb-748/latest.zip": "\"7f3f7074556f4d20783f8aa4887309d1\" | Fri, 25 Sep 2026 00:01:55 GMT | 113629",
-    "https://www.stm.info/sites/default/files/gtfs/gtfs_stm.zip": "\"639292991429085952\" | Tue, 03 Nov 2026 15:39:02 GMT | 69093778",
+    "https://content.amtrak.com/content/gtfs/GTFS.zip": "\"1b852bdba7a4f976df9fe5d282fda8d7:1797177605.685421\" | Sun, 13 Dec 2026 16:00:07 GMT | 18693223",
+    "https://exo.quebec/uploads/ressources-telechargeables/a-propos/donnees-ouvertes/trains/google_transit.zip": "\"1d001-661946ed0c66d\" | Tue, 01 Dec 2026 15:46:42 GMT | 118785",
+    "https://gtfs.gpmmom.ca/gtfs/gtfs.zip": "0x8DF58FAF1CEC838 | Sun, 13 Dec 2026 09:24:53 GMT | 621548",
+    "https://www.stm.info/sites/default/files/gtfs/gtfs_stm.zip": "\"639325051072120325\" | Thu, 10 Dec 2026 18:11:47 GMT | 74181968",
     "https://www.viarail.ca/sites/all/files/gtfs/viarail.zip": "\"fa778-660b4faab2c8b\" | Fri, 20 Nov 2026 13:11:16 GMT | 1025912"
   },
   "ottawa": {
-    "https://oct-gtfs-emasagcnfmcgeham.z01.azurefd.net/public-access/GTFSExport.zip": "0x8DF51A211C20ECA | Fri, 04 Dec 2026 01:01:03 GMT | 36030742",
+    "https://oct-gtfs-emasagcnfmcgeham.z01.azurefd.net/public-access/GTFSExport.zip": "0x8DF573CE3800813 | Fri, 11 Dec 2026 04:11:53 GMT | 37254095",
     "https://www.viarail.ca/sites/all/files/gtfs/viarail.zip": "\"fa778-660b4faab2c8b\" | Fri, 20 Nov 2026 13:11:16 GMT | 1025912"
   },
   "toronto": {
     "https://assets.metrolinx.com/raw/upload/Documents/Metrolinx/Open%20Data/GO-GTFS.zip": "\"d82c53f0dfb0c33be220c20ca3c7079f\" | Thu, 03 Dec 2026 20:24:36 GMT | 10949259",
-    "https://assets.metrolinx.com/raw/upload/Documents/Metrolinx/Open%20Data/UP-GTFS.zip": "\"a6b042bb6d62b636fd9d73da42304982\" | Thu, 03 Dec 2026 20:25:13 GMT | 922419",
-    "https://opendata.toronto.ca/toronto.transit.commission/ttc-routes-and-schedules/OpenData_TTC_Schedules.zip": "\"1bb2880-65f86db2914c0\" | Thu, 05 Nov 2026 12:44:27 GMT | 29042816",
+    "https://assets.metrolinx.com/raw/upload/Documents/Metrolinx/Open%20Data/UP-GTFS.zip": "\"c647d8a235d1b4bf804601dd6e957595\" | Thu, 10 Dec 2026 02:19:03 GMT | 923979",
+    "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/b811ead4-6eaf-4adb-8408-d389fb5a069c/resource/c920e221-7a1c-488b-8c5b-6d8cd4e85eaf/download/completegtfs.zip": "\"1793823574.386-67548976-995693086\" | Wed, 04 Nov 2026 20:19:34 GMT | 67548976",
+    "https://content.amtrak.com/content/gtfs/GTFS.zip": "\"1b852bdba7a4f976df9fe5d282fda8d7:1797177605.685421\" | Sun, 13 Dec 2026 16:00:07 GMT | 18693223",
     "https://www.viarail.ca/sites/all/files/gtfs/viarail.zip": "\"fa778-660b4faab2c8b\" | Fri, 20 Nov 2026 13:11:16 GMT | 1025912"
   },
   "vancouver": {
-    "https://gtfs-static.translink.ca/gtfs/google_transit.zip": "Fri, 04 Dec 2026 13:37:21 GMT | 16202539",
+    "https://content.amtrak.com/content/gtfs/GTFS.zip": "\"1b852bdba7a4f976df9fe5d282fda8d7:1797177605.685421\" | Sun, 13 Dec 2026 16:00:07 GMT | 18693223",
+    "https://gtfs-static.translink.ca/gtfs/google_transit.zip": "Fri, 11 Dec 2026 13:37:17 GMT | 16213503",
     "https://www.viarail.ca/sites/all/files/gtfs/viarail.zip": "\"fa778-660b4faab2c8b\" | Fri, 20 Nov 2026 13:11:16 GMT | 1025912"
   },
   "waterloo": {
+    "https://assets.metrolinx.com/raw/upload/Documents/Metrolinx/Open%20Data/GO-GTFS.zip": "\"d82c53f0dfb0c33be220c20ca3c7079f\" | Thu, 03 Dec 2026 20:24:36 GMT | 10949259",
     "https://webapps.regionofwaterloo.ca/api/grt-routes/api/staticfeeds/2": "87117",
     "https://www.viarail.ca/sites/all/files/gtfs/viarail.zip": "\"fa778-660b4faab2c8b\" | Fri, 20 Nov 2026 13:11:16 GMT | 1025912",
     "specials/waterloo-central-christmas": "local 1e384d6f6fffb4a6"
