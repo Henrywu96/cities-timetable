@@ -10,7 +10,7 @@
       "bytes": 194252
     },
     "montreal": {
-      "generatedAt": "2026-12-20T15:16:45.682Z",
+      "generatedAt": "2026-12-27T16:16:09.185Z",
       "feedStart": "20261026",
       "feedEnd": "20270321",
       "lines": 17,
@@ -18,36 +18,36 @@
       "bytes": 1575825
     },
     "ottawa": {
-      "generatedAt": "2026-12-20T15:16:19.008Z",
-      "feedStart": "20261220",
-      "feedEnd": "20270120",
+      "generatedAt": "2026-12-27T16:15:29.661Z",
+      "feedStart": "20261224",
+      "feedEnd": "20270124",
       "lines": 6,
       "trips": 2499,
-      "bytes": 215714
+      "bytes": 215725
     },
     "toronto": {
-      "generatedAt": "2026-12-20T15:16:32.373Z",
-      "feedStart": "20261220",
-      "feedEnd": "20270101",
+      "generatedAt": "2026-12-27T16:15:54.655Z",
+      "feedStart": "20261228",
+      "feedEnd": "20270102",
       "lines": 33,
-      "trips": 32668,
-      "bytes": 3127605
+      "trips": 32394,
+      "bytes": 3083188
     },
     "vancouver": {
-      "generatedAt": "2026-12-20T15:16:51.064Z",
+      "generatedAt": "2026-12-27T16:16:18.865Z",
       "feedStart": "20260907",
-      "feedEnd": "20270103",
+      "feedEnd": "20270418",
       "lines": 6,
-      "trips": 5444,
-      "bytes": 1081534
+      "trips": 10779,
+      "bytes": 1305366
     },
     "waterloo": {
-      "generatedAt": "2026-12-06T01:16:22.160Z",
+      "generatedAt": "2026-12-27T16:15:35.647Z",
       "feedStart": "20260705",
       "feedEnd": "20280703",
       "lines": 4,
-      "trips": 939,
-      "bytes": 176786
+      "trips": 2604,
+      "bytes": 272908
     }
   }
 }
